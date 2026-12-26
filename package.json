@@ -1,5 +1,6 @@
 {
-  "name": "revision-gate",
+  "name": "content-approval-workflow",
+  "description": "内容审核与版本管理。新稿待审时保留已发布内容，审核通过后再替换，并拦截对过期稿件的审批。用 TypeScript 状态机实现。",
   "private": true,
   "type": "module",
   "engines": {
